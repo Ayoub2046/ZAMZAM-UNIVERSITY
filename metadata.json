@@ -1,0 +1,6 @@
+{
+  "name": "Student Evaluation & Interest System",
+  "description": "Yearly evaluation and analytics system for tracking student interest and feedback at Zamzam University.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,30 @@
+{
+  "evaluations": [],
+  "users": [
+    {
+      "id": "usr_1",
+      "email": "admin@zust.edu.so",
+      "name": "Dr. Ayoub Adam",
+      "role": "Admin",
+      "status": "Active",
+      "createdAt": "2025-01-10T08:00:00Z"
+    },
+    {
+      "id": "usr_2",
+      "email": "fatima.mohamed@zust.edu.so",
+      "name": "Fatima Mohamed",
+      "role": "Admin",
+      "status": "Active",
+      "createdAt": "2025-02-15T09:30:00Z"
+    },
+    {
+      "id": "usr_3",
+      "email": "abdi.ali@zust.edu.so",
+      "name": "Abdi Ali Yusuf",
+      "role": "Data Entry",
+      "status": "Active",
+      "createdAt": "2025-05-20T11:15:00Z"
+    }
+  ],
+  "activityLogs": []
+}
